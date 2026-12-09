@@ -1,0 +1,22 @@
+# Compiled programs
+*.out
+*.o
+*.exe
+
+# Profiler output and local results
+*.nsys-rep
+*.ncu-rep
+perf.data*
+gmon.out
+
+# Reference solutions (kept locally, never submitted)
+*solution.c
+*solution.cu
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.history
